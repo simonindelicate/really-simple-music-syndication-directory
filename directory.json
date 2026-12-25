@@ -4,7 +4,7 @@
  "description": "An open list of music catalogues published with RSMS (Really Simple Music Syndication): musicians and labels publishing their own records, which any player can read.",
  "repository": "https://github.com/simonindelicate/really-simple-music-syndication-directory",
  "submit": "https://rsms-directory.simonindelicate23.workers.dev/submit",
- "updated": "2026-12-24T10:56:42.679Z",
+ "updated": "2026-12-25T11:07:38.302Z",
  "count": 3,
  "catalogues": [
   {
@@ -39,10 +39,10 @@
     "Nu Country"
    ],
    "feedVersion": "1",
-   "generatedAt": "2026-12-24T10:56:44.738Z",
+   "generatedAt": "2026-12-25T11:07:39.933Z",
    "firstSeen": "2026-10-05T19:50:22.969Z",
-   "lastChecked": "2026-12-24T10:56:42.679Z",
-   "lastOk": "2026-12-24T10:56:42.679Z",
+   "lastChecked": "2026-12-25T11:07:38.302Z",
+   "lastOk": "2026-12-25T11:07:38.302Z",
    "failures": 0
   },
   {
@@ -74,10 +74,10 @@
     "Narrative Alignment"
    ],
    "feedVersion": "1",
-   "generatedAt": "2026-12-24T10:56:44.921Z",
+   "generatedAt": "2026-12-25T11:07:40.235Z",
    "firstSeen": "2026-10-05T19:50:22.969Z",
-   "lastChecked": "2026-12-24T10:56:42.679Z",
-   "lastOk": "2026-12-24T10:56:42.679Z",
+   "lastChecked": "2026-12-25T11:07:38.302Z",
+   "lastOk": "2026-12-25T11:07:38.302Z",
    "failures": 0
   },
   {
@@ -97,8 +97,8 @@
    "feedVersion": "1",
    "generatedAt": "2026-10-04T20:33:18.851Z",
    "firstSeen": "2026-10-05T19:50:22.969Z",
-   "lastChecked": "2026-12-24T10:56:42.679Z",
-   "lastOk": "2026-12-24T10:56:42.679Z",
+   "lastChecked": "2026-12-25T11:07:38.302Z",
+   "lastOk": "2026-12-25T11:07:38.302Z",
    "failures": 0
   }
  ]
